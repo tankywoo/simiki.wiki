@@ -11,4 +11,4 @@ Thank you!
 <!-- add your wiki site here in order --> 
 
 * [Wiki · Tanky Woo](http://wiki.tankywoo.com/)
-* [cliwiki](http://cli.xuanwo.org/)
+* [CLI Wiki](http://cli.xuanwo.org/)
