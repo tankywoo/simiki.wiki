@@ -12,3 +12,4 @@ Thank you!
 
 * [Wiki · Tanky Woo](http://wiki.tankywoo.com/)
 * [CLI Wiki](http://cli.xuanwo.org/)
+* [jerryzhang's wiki](http://wiki.zhangjiee.com/)
