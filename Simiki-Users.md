@@ -11,5 +11,5 @@ Thank you!
 <!-- add your wiki site here in order --> 
 
 * [Wiki · Tanky Woo](http://wiki.tankywoo.com/)
-* [CLI Wiki](http://cli.xuanwo.org/)
+* [CLI cookbook](https://cli.xuanwo.org/)
 * [jerryzhang's wiki](http://wiki.zhangjiee.com/)
