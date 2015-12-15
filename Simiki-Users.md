@@ -13,3 +13,4 @@ Thank you!
 * [Wiki · Tanky Woo](http://wiki.tankywoo.com/)
 * [CLI cookbook](https://cli.xuanwo.org/)
 * [jerryzhang's wiki](http://wiki.zhangjiee.com/)
+* [JR's Wiki](http://wiki.jrwang.me/)
