@@ -17,3 +17,4 @@ Thank you!
 * [Thornbird's Wiki](http://wiki.17co8.com/)
 * [Wiki · Nova](http://wiki.quartz.ren/)
 * [Wiki · yi_Xu](http://wiki.yixuju.cn/)
+* [PUBG_wiki](http://www.xu81.com/pubg_wiki)
