@@ -6,16 +6,3 @@ Just click the **Edit** button on the top right.
 
 Thank you!
 
----
-
-<!-- add your wiki site here in order --> 
-
-* [Wiki · Tanky Woo](http://wiki.tankywoo.com/)
-* [CLI cookbook](https://cli.xuanwo.org/)
-* [jerryzhang's wiki](http://wiki.zhangjiee.com/)
-* [JR's Wiki](http://wiki.jrwang.me/)
-* [Thornbird's Wiki](http://wiki.17co8.com/)
-* [Wiki · Nova](http://wiki.quartz.ren/)
-* [Wiki · yi_Xu](http://wiki.yixuju.cn/)
-* [PUBG_wiki](http://www.xu81.com/pubg_wiki)
-* [Wiki · 箫声远](http://thqy39.coding.me/WIKI/)
