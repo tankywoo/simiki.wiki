@@ -10,6 +10,7 @@ Thank you!
 
 <!-- add your wiki site here in order --> 
 
+* [文剑木然の维基](https://wiki.jlice.top/)
 * [Wiki · Tanky Woo](http://wiki.tankywoo.com/)
 * [CLI cookbook](https://cli.xuanwo.org/)
 * [jerryzhang's wiki](http://wiki.zhangjiee.com/)
