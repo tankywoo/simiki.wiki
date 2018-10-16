@@ -20,3 +20,4 @@ Thank you!
 * [Wiki · yi_Xu](http://wiki.yixuju.cn/)
 * [PUBG_wiki](http://www.xu81.com/pubg_wiki)
 * [Wiki · 箫声远](http://thqy39.coding.me/WIKI/)
+* [cuteximi's wiki](http://wiki.cuteximi.com)
