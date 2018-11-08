@@ -21,3 +21,4 @@ Thank you!
 * [PUBG_wiki](http://www.xu81.com/pubg_wiki)
 * [Wiki · 箫声远](http://thqy39.coding.me/WIKI/)
 * [cuteximi's wiki](http://wiki.cuteximi.com)
+* [louis's Wike](http://wiki.fenghong.tech)
