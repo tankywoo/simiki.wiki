@@ -23,4 +23,3 @@ Thank you!
 * [cuteximi's wiki](http://wiki.cuteximi.com)
 * [Wiki · Louis](http://wiki.fenghong.tech)
 * [Wiki · geekdream](http://wiki.geekdream.com/)
-* [Wiki · Phixyn](http://wiki.phixyn.com/)
